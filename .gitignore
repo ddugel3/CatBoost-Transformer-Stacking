@@ -1,0 +1,25 @@
+# data
+data/
+*.csv
+
+# artifacts / cache
+cache/
+cache_v6_merged/
+artifacts/
+*_backup*
+*.npy
+*.npz
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# logs
+*.log
+
+# OS
+.DS_Store
